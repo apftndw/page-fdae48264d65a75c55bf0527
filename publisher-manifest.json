@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "862a3600c89670d91814c1b1",
+  "owner": "apftndw",
+  "repo": "page-fdae48264d65a75c55bf0527",
+  "title": "微橙云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "fdae48264d65a75c55bf0527",
+      "a": "微橙云",
+      "b": "2027最新官网",
+      "entity": "微橙云",
+      "brand": "微橙云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "cf2003f12f8f334203fc974ff77b09f522246ef88118ce4b81551c0af2b23d5b",
+      "content": {
+        "primary_entity": "微橙云",
+        "keyword1": "微橙云",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备类型选择客户端，再按文档完成订阅配置。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好套餐，导入订阅，即刻开始加速体验。",
+          "AI_CLOSING_TITLE": "微橙云，连接更顺滑",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档套餐，覆盖 100GB 至 1000GB 月流量，支持 3 至 20 台设备同时在线。旗舰版搭载 IPLC 专线并优化游戏加速，团队版支持定制路由，适合不同规模的个人与团队使用。",
+          "AI_FEATURES_INTRO": "从流量、设备数到专线能力，按实际需求对照套餐。",
+          "AI_FEATURES_TITLE": "选择适合的加速方案",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量，支持 3 台设备，适合轻度浏览与基础流媒体。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量，支持 5 台设备，含 IPLC 专线游戏加速与优先工单。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量，支持 20 台设备，可定制路由并配专属客户经理。",
+          "AI_FEATURE_TITLE_1": "入门轻量",
+          "AI_FEATURE_TITLE_2": "性能均衡",
+          "AI_FEATURE_TITLE_3": "团队协作",
+          "AI_GUIDE_INTRO": "选择服务、核对设备适配、导入订阅三个步骤。",
+          "AI_GUIDE_TITLE": "三步完成配置",
+          "AI_HERO_INTRO": "微橙云为个人与团队提供海外网络加速服务，三档套餐覆盖不同流量与设备需求。旗舰版搭载 IPLC 专线，适合游戏与高清流媒体。按设备选择客户端后，参照文档导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "微橙云，畅连全球",
+          "AI_HIGHLIGHT_1": "三档套餐，月付年付灵活可选",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线游戏加速",
+          "AI_HIGHLIGHT_3": "多设备在线，团队版支持 20 台",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月，年付更划算。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "浏览套餐详情，根据流量和在线设备数确定基础版、旗舰版或团队版。",
+          "AI_STEP_TEXT_2": "确认常用设备的系统版本和网络环境，对照套餐的设备数量要求。",
+          "AI_STEP_TEXT_3": "在客户端中导入订阅链接，按照对应客户端文档完成配置并连接节点。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "微橙云加速",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "微橙云套餐可以中途升级吗？",
+          "AI_FAQ_ANSWER_1": "可以。在账户有效期内通常支持升级到更高档套餐，具体补差价规则和操作流程请参考购买页说明或联系客服。",
+          "AI_FAQ_QUESTION_2": "一个账号最多能在几台设备上使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备同时在线，旗舰版5台，团队版20台。超出限制可能导致连接失败，建议按需选择套餐。",
+          "AI_FAQ_QUESTION_3": "年付和月付有什么区别？",
+          "AI_FAQ_ANSWER_3": "年付相当于支付10个月费用，享受12个月服务。基础版年付150元，旗舰版350元，团队版850元，比按月支付更划算。",
+          "AI_FAQ_QUESTION_4": "旗舰版的流媒体解锁支持哪些平台？",
+          "AI_FAQ_ANSWER_4": "旗舰版宣称全节点原生流媒体解锁，通常覆盖主流视频平台。实际解锁效果可能因平台策略调整而变化，建议以当前测试为准。",
+          "AI_FAQ_QUESTION_5": "如何导入订阅到客户端？",
+          "AI_FAQ_ANSWER_5": "购买后获取订阅链接，在所选客户端中通过导入功能添加该链接即可。不同客户端操作路径略有差异，具体请查阅客户端文档。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--mest5a943alwf.com",
+    "host": "xn--mest5a943alwf.com"
+  },
+  "file_hashes": {
+    "index.html": "f76cf6fb858723aa9af159ae0564fc79c590f2ffaebba2c0b894ab5255dbabfe",
+    "sitemap.xml": "0776d4ba55406a0153410d458f65f6621c868c36960adb0292d83d5c068cf53a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "1c4aa73c35e5744ab6dea0e673c921f28080b5672ab19ed8a7354fb31ca23c77",
+    "robots.txt": "a0f9824958a578f663bfa8d8df79ecb40a24687231e36b7f42b23aa2cb99c84a",
+    "bc31a18eea21b43746673637043d741b.txt": "057cfcccc5845132eb31de32b7d3533e705b4f567d5735981faefb4ff113a013"
+  },
+  "revision": "0b03cd6b4a6bc337fb5d81c7ca4e7d7a93f2eb8061cd348888bb92b29b57a8a6"
+}
